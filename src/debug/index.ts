@@ -1,0 +1,1 @@
+export { flatLog } from './flatLog'

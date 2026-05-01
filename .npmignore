@@ -1,0 +1,29 @@
+# Source files
+src/
+test/
+
+# Config files
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+.eslintrc*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor directories
+.vscode/
+.idea/
+
+# Build artifacts
+dist/
+
+# Git files
+.git/
+.gitignore
+
+# Skill doc
+SKILL.md
+.trae/
