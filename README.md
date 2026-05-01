@@ -1,14 +1,14 @@
-# hangUtils
+# @loary/hang-utils
 
 > 基于 Ramda 的函数式工具类库，模块化拆分，支持按需引入
 
-[![npm version](https://img.shields.io/npm/v/hangUtils.svg)](https://www.npmjs.com/package/hangUtils)
-[![license](https://img.shields.io/npm/l/hangUtils.svg)](https://www.npmjs.com/package/hangUtils)
+[![npm version](https://img.shields.io/npm/v/@loary/hang-utils.svg)](https://www.npmjs.com/package/@loary/hang-utils)
+[![license](https://img.shields.io/npm/l/@loary/hang-utils.svg)](https://www.npmjs.com/package/@loary/hang-utils)
 
 ## ✨ 特性
 
 - **模块化拆分**：函数按类型拆分到独立模块
-- **按需引入**：Tree-shaking 友好，支持 `import { debounce } from 'hangUtils/function'`
+- **按需引入**：Tree-shaking 友好，支持 `import { debounce } from '@loary/hang-utils/function'`
 - **TypeScript 完整支持**：所有函数都有类型声明
 - **函数式编程风格**：支持柯里化、管道等函数式模式
 - **无隐式依赖**：跨模块依赖统一管理
@@ -17,13 +17,13 @@
 
 ```bash
 # npm
-npm install hangUtils
+npm install @loary/hang-utils
 
 # yarn
-yarn add hangUtils
+yarn add @loary/hang-utils
 
 # pnpm
-pnpm add hangUtils
+pnpm add @loary/hang-utils
 ```
 
 ## 🔨 使用
@@ -31,29 +31,29 @@ pnpm add hangUtils
 ### 全量引入
 
 ```typescript
-import { debounce, unique, classNames, go } from 'hangUtils'
+import { debounce, unique, classNames, go } from '@loary/hang-utils'
 ```
 
 ### 按需引入（推荐）
 
 ```typescript
 // 函数工具
-import { debounce, go, OR } from 'hangUtils/function'
+import { debounce, go, OR } from '@loary/hang-utils/function'
 
 // 数组工具
-import { unique, idEqual, updateBy } from 'hangUtils/array'
+import { unique, idEqual, updateBy } from '@loary/hang-utils/array'
 
 // 字符串工具
-import { classNames, removeExt } from 'hangUtils/string'
+import { classNames, removeExt } from '@loary/hang-utils/string'
 
 // 浏览器工具
-import { copyToClipboard, download } from 'hangUtils/browser'
+import { copyToClipboard, download } from '@loary/hang-utils/browser'
 
 // URL 工具
-import { getQueryParams, setQueryParams } from 'hangUtils/url'
+import { getQueryParams, setQueryParams } from '@loary/hang-utils/url'
 
 // 异步工具
-import { sleep, retry } from 'hangUtils/async'
+import { sleep, retry } from '@loary/hang-utils/async'
 ```
 
 ## 📖 API 文档
@@ -61,7 +61,7 @@ import { sleep, retry } from 'hangUtils/async'
 ### Array 模块
 
 ```typescript
-import { appendOrRemove, unique, idEqual, updateBy, removeBy } from 'hangUtils/array'
+import { appendOrRemove, unique, idEqual, updateBy, removeBy } from '@loary/hang-utils/array'
 ```
 
 #### appendOrRemove
@@ -98,7 +98,7 @@ users.find(findById(1))
 ### String 模块
 
 ```typescript
-import { classNames, removeExt, getFileName } from 'hangUtils/string'
+import { classNames, removeExt, getFileName } from '@loary/hang-utils/string'
 ```
 
 #### classNames / clsNms
@@ -123,7 +123,7 @@ removeExt('archive.tar.gz', { removeAll: true }) // 'archive'
 ### Function 模块
 
 ```typescript
-import { debounce, go, OR, AND, oneOf } from 'hangUtils/function'
+import { debounce, go, OR, AND, oneOf } from '@loary/hang-utils/function'
 ```
 
 #### debounce
@@ -150,7 +150,7 @@ pipeline(5) // → 11
 ### URL 模块
 
 ```typescript
-import { getQueryParams, queryObjToStr, setQueryParams } from 'hangUtils/url'
+import { getQueryParams, queryObjToStr, setQueryParams } from '@loary/hang-utils/url'
 ```
 
 #### getQueryParams
@@ -171,7 +171,7 @@ setQueryParams({ page: 2 }) // 更新地址栏
 ### Browser 模块
 
 ```typescript
-import { copyToClipboard, download } from 'hangUtils/browser'
+import { copyToClipboard, download } from '@loary/hang-utils/browser'
 ```
 
 #### copyToClipboard
@@ -184,7 +184,7 @@ copyToClipboard('要复制的文本')
 ### Async 模块
 
 ```typescript
-import { sleep, retry, timer } from 'hangUtils/async'
+import { sleep, retry, timer } from '@loary/hang-utils/async'
 ```
 
 #### sleep

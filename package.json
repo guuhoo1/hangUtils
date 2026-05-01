@@ -1,6 +1,6 @@
 {
-  "name": "hangUtils",
-  "version": "1.0.0",
+  "name": "@loary/hang-utils",
+  "version": "2.0.0",
   "description": "基于 Ramda 的工具类库 - 模块化重构版本",
   "keywords": [
     "utils",
@@ -17,6 +17,10 @@
   "main": "./dist/index.js",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ClementBolin/weatherCLI.git"
+  },
   "exports": {
     ".": {
       "import": "./dist/index.js",
